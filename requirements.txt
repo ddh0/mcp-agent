@@ -1,0 +1,16 @@
+# Core MCP server + tools
+fastmcp>=4.2
+numpy>=1.26
+scipy>=1.11
+
+# Web search / fetch
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.1
+curl_cffi>=0.6
+trafilatura>=1.6
+brotlicffi>=1.1
+
+# Optional: the `consult_gemini` tool (Gemini outsourcing).
+# The server runs fine without this; just remove the line if you don't want it.
+google-genai>=1.0

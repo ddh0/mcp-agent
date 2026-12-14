@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtualenv (created by run.sh)
+.venv/
+venv/
+
+# Runtime state: memory DB, usage ledger, calibration cache, snapshots.
+# Created automatically on first use; never commit it.
+data/
+
+# Secrets
+gemini_api_key
+*.key
+
+# OS
+.DS_Store
